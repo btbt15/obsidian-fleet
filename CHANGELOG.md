@@ -2,3 +2,4 @@
 
 - 2026-07-26: add pinata upload helper
 - 2026-07-27: update license headers
+- 2026-07-27: improve error handling in deploy script
