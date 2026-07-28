@@ -4,3 +4,4 @@
 - 2026-07-27: update license headers
 - 2026-07-27: improve error handling in deploy script
 - 2026-07-27: document deployment steps
+- 2026-07-28: add CI workflow
