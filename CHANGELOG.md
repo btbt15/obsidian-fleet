@@ -7,3 +7,4 @@
 - 2026-07-28: add CI workflow
 - 2026-07-28: reduce contract size
 - 2026-07-28: add .env.example
+- 2026-07-29: add security notes
