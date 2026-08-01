@@ -9,3 +9,4 @@
 - 2026-07-28: add .env.example
 - 2026-07-29: add security notes
 - 2026-07-29: document deployment steps
+- 2026-08-01: add whitelist merkle verification
