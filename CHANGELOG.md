@@ -11,3 +11,4 @@
 - 2026-07-29: document deployment steps
 - 2026-08-01: add whitelist merkle verification
 - 2026-08-03: add whitelist merkle verification
+- 2026-08-03: add CI workflow
